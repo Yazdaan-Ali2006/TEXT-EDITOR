@@ -10,15 +10,6 @@
 ![Course](https://img.shields.io/badge/CS--218-DSA-8A2BE2?style=for-the-badge)
 ![University](https://img.shields.io/badge/NED%20University-Karachi-B22222?style=for-the-badge)
 
-### 👥 Contributors
-
-| Name | Contribution |
-|:---:|:---:|
-| **Hafsa Shakeel** | Text storage and file management |
-| **Abdur Rehman** | Document structure and editing engine |
-| **Ataifa Faisal** | Stack architecture and undo/redo system |
-| **Yazdaan Ali Mirza** | String matching and search/replace engine |
-
 ### A fast, keyboard-driven console text editor where **every data structure is hand-written**.
 **Doubly linked list · Dynamic arrays · Two-stack Undo/Redo · KMP search · Binary search**
 
